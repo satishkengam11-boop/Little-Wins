@@ -22,7 +22,7 @@ On a plain http address the app can still use photos.
 OPEN IT LIKE AN APP
 
 iPhone: open the address in Safari, tap Share, then Add to Home Screen.
-Android: open the address in Chrome, tap the menu, then Add to Home screen.
+Android: open it in Chrome, tap the menu, then Add to Home screen.
 
 
 CHANGE THINGS
